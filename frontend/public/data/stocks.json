@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-20T23:42:51.795857+08:00",
+  "generatedAt": "2026-11-24T02:41:21.727052+08:00",
   "config": {
     "ma_period": 5,
     "rsi_period": 14,
@@ -11,7 +11,7 @@
     "vol_avg_days": 20,
     "lookback_days": 120
   },
-  "totalScanned": 1091,
+  "totalScanned": 1090,
   "totalPassed": 5,
   "stocks": [
     {
@@ -27,16 +27,16 @@
       "undervalPct": -12.2,
       "yoyPct": 78.8,
       "yoyTrend": null,
-      "volume": 6827759,
-      "avgVolume": 1426056,
-      "volRatio": 4.79,
+      "volume": 6789698,
+      "avgVolume": 1424153,
+      "volRatio": 4.77,
       "volSpark": [
         11,
-        27,
+        28,
         17,
         18,
         18,
-        63,
+        64,
         100
       ],
       "dataSource": "yahoo-bulk",
@@ -70,9 +70,9 @@
       "undervalPct": -97.5,
       "yoyPct": 34.7,
       "yoyTrend": null,
-      "volume": 10601,
-      "avgVolume": 20539,
-      "volRatio": 0.52,
+      "volume": 10027,
+      "avgVolume": 20510,
+      "volRatio": 0.49,
       "volSpark": [
         100,
         35,
@@ -80,7 +80,7 @@
         93,
         20,
         7,
-        18
+        17
       ],
       "dataSource": "yahoo-bulk",
       "signal": "buy",
@@ -113,9 +113,9 @@
       "undervalPct": 42.0,
       "yoyPct": 37.3,
       "yoyTrend": null,
-      "volume": 226274,
-      "avgVolume": 127586,
-      "volRatio": 1.77,
+      "volume": 210136,
+      "avgVolume": 126779,
+      "volRatio": 1.66,
       "volSpark": [
         64,
         78,
@@ -123,7 +123,7 @@
         100,
         43,
         81,
-        85
+        79
       ],
       "dataSource": "yahoo-bulk",
       "signal": "buy",
@@ -156,14 +156,14 @@
       "undervalPct": 9.8,
       "yoyPct": 14.6,
       "yoyTrend": null,
-      "volume": 8574881,
-      "avgVolume": 1163000,
-      "volRatio": 7.37,
+      "volume": 8493824,
+      "avgVolume": 1158947,
+      "volRatio": 7.33,
       "volSpark": [
         5,
         14,
         10,
-        40,
+        41,
         23,
         48,
         100
@@ -199,9 +199,9 @@
       "undervalPct": 33.0,
       "yoyPct": 15.6,
       "yoyTrend": null,
-      "volume": 1794407,
-      "avgVolume": 571063,
-      "volRatio": 3.14,
+      "volume": 1784518,
+      "avgVolume": 570568,
+      "volRatio": 3.13,
       "volSpark": [
         7,
         23,
