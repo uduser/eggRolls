@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T22:51:12.247992+08:00",
+  "generatedAt": "2027-01-01T23:18:06.895173+08:00",
   "config": {
     "ma_period": 5,
     "rsi_period": 14,
@@ -27,9 +27,9 @@
       "undervalPct": -88.9,
       "yoyPct": 611.7,
       "yoyTrend": null,
-      "volume": 24114601,
-      "avgVolume": 40363229,
-      "volRatio": 0.6,
+      "volume": 23814968,
+      "avgVolume": 40348247,
+      "volRatio": 0.59,
       "volSpark": [
         91,
         100,
@@ -37,7 +37,7 @@
         48,
         60,
         55,
-        50
+        49
       ],
       "dataSource": "yahoo-bulk",
       "signal": "watch",
@@ -70,9 +70,9 @@
       "undervalPct": -47.9,
       "yoyPct": 49.7,
       "yoyTrend": null,
-      "volume": 8900241,
-      "avgVolume": 27085437,
-      "volRatio": 0.33,
+      "volume": 8717099,
+      "avgVolume": 27076280,
+      "volRatio": 0.32,
       "volSpark": [
         100,
         90,
@@ -80,7 +80,7 @@
         83,
         95,
         66,
-        43
+        42
       ],
       "dataSource": "yahoo-bulk",
       "signal": "watch",
@@ -113,9 +113,9 @@
       "undervalPct": -28.3,
       "yoyPct": 50.9,
       "yoyTrend": null,
-      "volume": 17680777,
-      "avgVolume": 26325695,
-      "volRatio": 0.67,
+      "volume": 17108111,
+      "avgVolume": 26297062,
+      "volRatio": 0.65,
       "volSpark": [
         91,
         100,
@@ -123,7 +123,7 @@
         74,
         67,
         62,
-        74
+        71
       ],
       "dataSource": "yahoo-bulk",
       "signal": "watch",
@@ -156,8 +156,8 @@
       "undervalPct": 168.9,
       "yoyPct": 44.6,
       "yoyTrend": null,
-      "volume": 257161,
-      "avgVolume": 771703,
+      "volume": 251470,
+      "avgVolume": 771418,
       "volRatio": 0.33,
       "volSpark": [
         77,
@@ -166,7 +166,7 @@
         66,
         73,
         51,
-        29
+        28
       ],
       "dataSource": "yahoo-bulk",
       "signal": "hold",
@@ -199,8 +199,8 @@
       "undervalPct": null,
       "yoyPct": null,
       "yoyTrend": null,
-      "volume": 24564159,
-      "avgVolume": 61678412,
+      "volume": 24518100,
+      "avgVolume": 61676109,
       "volRatio": 0.4,
       "volSpark": [
         67,
@@ -242,9 +242,9 @@
       "undervalPct": null,
       "yoyPct": null,
       "yoyTrend": null,
-      "volume": 53563674,
-      "avgVolume": 131748881,
-      "volRatio": 0.41,
+      "volume": 51379022,
+      "avgVolume": 131639648,
+      "volRatio": 0.39,
       "volSpark": [
         56,
         100,
@@ -252,7 +252,7 @@
         51,
         47,
         45,
-        32
+        31
       ],
       "dataSource": "yahoo-bulk",
       "signal": "hold",
